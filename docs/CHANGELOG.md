@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Security
+- `cookie` 0.18.3 (private cookie nonces could repeat in processes that fork).
+
+### Changed
+- Dependencies: Tauri 2.13 (the crate and `@tauri-apps/api` together: `tauri build` refuses a minor-version gap between them, which CI does not build), `rusqlite` 0.43 (bundled SQLite 3.54.1; empty SQL is now refused, none in Humcase), Tiptap 3.35, `zip` 9.9, i18next 27.2, Vite 8.4, `@tauri-apps/cli` 2.12.6.
+
 ## [0.10.2] - 2026-11-14
 
 An update closes only the Humcase it replaces.
